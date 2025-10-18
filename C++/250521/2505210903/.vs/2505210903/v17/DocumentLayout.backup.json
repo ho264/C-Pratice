@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD024E04-8EA1-416B-8A2C-84893B6300F2}|2505211028\\2505211028.vcxproj|C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505211028\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BD024E04-8EA1-416B-8A2C-84893B6300F2}|2505211028\\2505211028.vcxproj|solutionrelative:2505211028\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C344D932-E247-4087-AD04-8F56352773BB}|2505210954\\2505210954.vcxproj|C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210954\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C344D932-E247-4087-AD04-8F56352773BB}|2505210954\\2505210954.vcxproj|solutionrelative:2505210954\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7354F5A8-C28C-46A3-BF41-8AA803346C5E}|2505210903\\2505210903.vcxproj|C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210903\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7354F5A8-C28C-46A3-BF41-8AA803346C5E}|2505210903\\2505210903.vcxproj|solutionrelative:2505210903\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505211028\\main.cpp",
+              "RelativeDocumentMoniker": "2505211028\\main.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505211028\\main.cpp",
+              "RelativeToolTip": "2505211028\\main.cpp",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAI4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-21T01:28:40.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210954\\main.cpp",
+              "RelativeDocumentMoniker": "2505210954\\main.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210954\\main.cpp",
+              "RelativeToolTip": "2505210954\\main.cpp",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAKgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-21T00:54:25.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210903\\main.cpp",
+              "RelativeDocumentMoniker": "2505210903\\main.cpp",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\uBC14\uD0D5 \uD654\uBA74\\\uC774\uC601\uD638\\C\u002B\u002B\\250521\\2505210903\\2505210903\\main.cpp",
+              "RelativeToolTip": "2505210903\\main.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-21T00:04:35.584Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

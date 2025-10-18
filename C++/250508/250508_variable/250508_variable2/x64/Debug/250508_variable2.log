@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\User\OneDrive\바탕 화면\이영호\C++\250508\250508_variable\250508_variable2\main.cpp(40,6): warning C4305: '=': 'double'에서 'float'(으)로 잘립니다.
+  250508_variable2.vcxproj -> C:\Users\User\OneDrive\바탕 화면\이영호\C++\250508\250508_variable\x64\Debug\250508_variable2.exe

@@ -1,0 +1,14 @@
+﻿  Graph.c
+  TopologicalSort.c
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(31,18): warning C4013: 'strleng'이(가) 정의되지 않았습니다. extern은 int형을 반환하는 것으로 간주합니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(34,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(123,17): warning C4477: 'printf' : 서식 문자열 '%c'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'VElementType'입니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(123,17): warning C4313: 'printf': 서식 문자열의 '%c'이(가) VElementType' 형식의 인수 1과(와) 충돌합니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(133,20): warning C4477: 'printf' : 서식 문자열 '%c'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'VElementType'입니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\Graph.c(133,20): warning C4313: 'printf': 서식 문자열의 '%c'이(가) VElementType' 형식의 인수 1과(와) 충돌합니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\LinkedList.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  코드를 생성하고 있습니다...
+  (소스 파일 '../../TopologicalSort.c'을(를) 컴파일하는 중)
+  
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\TopologicalSort.c(31,12): warning C4477: 'printf' : 서식 문자열 '%c'에 'int' 형식의 인수가 필요하지만 variadic 인수 1의 형식이 'VElementType'입니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\TopologicalSort\TopologicalSort.c(31,12): warning C4313: 'printf': 서식 문자열의 '%c'이(가) VElementType' 형식의 인수 1과(와) 충돌합니다.

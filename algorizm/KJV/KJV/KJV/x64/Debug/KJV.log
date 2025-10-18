@@ -1,0 +1,4 @@
+﻿  Main.c
+C:\Users\User\OneDrive\바탕 화면\이영호\KJV\KJV\KJV\Main.c(24,22): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+C:\Users\User\OneDrive\바탕 화면\이영호\KJV\KJV\KJV\Main.c(35,16): warning C4267: '초기화 중': 'size_t'에서 'int'(으)로 변환하면서 데이터가 손실될 수 있습니다.
+  KJV.vcxproj -> C:\Users\User\OneDrive\바탕 화면\이영호\KJV\KJV\x64\Debug\KJV.exe

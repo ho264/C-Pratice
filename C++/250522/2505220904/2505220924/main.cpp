@@ -1,0 +1,53 @@
+#include <iostream>
+#include <string>
+
+
+// 기능의 확장으로 본 상속
+class ExtString : public std::string 
+{
+public:
+	ExtString() {}
+	ExtString(char* pStr)
+		:std::string(pStr) {}
+
+	ExtString(std::string str)
+		:std::string(str) {}
+
+	int GetLength() 
+	{
+		const char* ptr = c_str(); // 문자열이 저장된 메모리 주소값을 전달하는
+									// string 클래스의 맴버함수
+
+		int count = 0;
+		for (count = 0; ptr[count] != 0; count++);
+
+		return count;
+	}
+};
+
+
+int main()
+{
+	using namespace std;
+
+	ExtString str((char*)"Monster");
+
+	cout << "str 문자열 길이 : " << str.GetLength() << endl;
+
+	cout << str << endl;
+
+	string str2 = "I am a boy!";
+	ExtString extStr(str2);
+
+	cout << "extStr 문자열 길이 : " << extStr.GetLength() << endl;
+	cout << extStr << endl;
+
+	//ExtString str3 = str + " " + extStr;
+
+	ExtString str3 = str + extStr;
+
+	cout << "str3 문자열 길이 : " << str3.GetLength() << endl;
+	cout << str3 << endl;
+
+	return 0; 
+}
